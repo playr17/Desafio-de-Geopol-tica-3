@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Global de Negociações Comerciais - Projeto de Geopolítica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <!-- Título do Jogo e do Projeto -->
+    <h1>Desafio Global de Negociações Comerciais</h1>
+    <p id="project-title"><strong>Projeto de Geopolítica</strong></p>
+    <p id="authors"><strong>Criado por:</strong> Igor Vicentin & Diego Henrique</p>
+
+    <p id="instructions">Cada grupo representa um país e toma decisões estratégicas de comércio internacional!</p>
+
+    <!-- Informações sobre o país -->
+    <div id="country-info">
+      <p><strong>País: </strong><span id="country-name">Brasil</span></p>
+      <p><strong>Produto Estratégico: </strong><span id="strategic-product">Café</span></p>
+      <p><strong>Preço de Exportação: </strong><span id="export-price">200</span> USD</p>
+    </div>
+
+    <!-- Opções de Decisão -->
+    <h3>Opções de Decisão</h3>
+    <div id="actions">
+      <button onclick="negotiate()">Negociar com outro país</button>
+      <button onclick="formAlliance()">Formar Aliança Comercial</button>
+      <button onclick="setExportPrice()">Definir Preço de Exportação</button>
+      <button onclick="endTurn()">Finalizar Turno</button>
+    </div>
+
+    <!-- Aliados -->
+    <h3>Aliados</h3>
+    <div id="alliances"></div>
+
+    <!-- Feedback -->
+    <h3>Feedback</h3>
+    <p id="feedback"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
